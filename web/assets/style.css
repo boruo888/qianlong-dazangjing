@@ -121,6 +121,23 @@ html[data-theme="night"] .topbar { background: rgba(24, 25, 21, .88); }
 }
 .search-go:hover { background: var(--accent-2); }
 
+/* GitHub 开源入口（顶栏，替代原顶部搜索框；首页已有大搜索框，避免重复） */
+.top-github {
+  flex: 1; max-width: 500px; min-width: 0; margin: 0 auto;
+  display: flex; align-items: center; gap: 9px;
+  height: 40px; padding: 0 16px 0 14px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: var(--card); color: var(--ink); text-decoration: none;
+  transition: border-color .15s, background .15s, box-shadow .15s;
+}
+.top-github:hover { border-color: var(--accent); background: var(--accent-soft); box-shadow: 0 0 0 3px rgba(154, 75, 45, .10); }
+.tg-ico { flex: none; width: 19px; height: 19px; color: var(--ink); }
+.top-github:hover .tg-ico { color: var(--accent); }
+.tg-main { flex: none; font-family: var(--serif); font-size: 14.5px; font-weight: 700; letter-spacing: .06em; }
+.top-github:hover .tg-main { color: var(--accent); }
+.tg-sub { flex: 1; min-width: 0; font-size: 12.5px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tg-arrow { flex: none; font-size: 15px; color: var(--accent); }
+
 .topnav { display: flex; align-items: center; gap: 4px; flex: none; margin-left: auto; }
 .topnav a { padding: 7px 12px; border-radius: 999px; font-size: 14.5px; color: var(--ink-2); transition: background .15s, color .15s; white-space: nowrap; }
 .topnav a:hover { color: var(--accent); background: var(--accent-soft); }
@@ -620,7 +637,7 @@ body.tts-on .reader-wrap { padding-bottom: 120px; }
   .topbar-inner { flex-wrap: wrap; height: auto; padding: 10px 14px; gap: 8px 10px; }
   .brand { order: 1; }
   .topnav { order: 2; }
-  .search-box { order: 3; flex-basis: 100%; max-width: none; }
+  .top-github { order: 3; flex-basis: 100%; max-width: none; }
   .page { padding: 18px 14px 30px; }
   .hero { padding: 28px 4px 16px; }
   .hero-search input { height: 48px; padding: 0 100px 0 44px; font-size: 15px; }
