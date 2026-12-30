@@ -1,0 +1,19 @@
+# 本地配置与凭据（切勿提交）
+web/inc/config.local.php
+*.env
+*.key
+*.pem
+*.log
+
+# 数据与构建产物
+*.db
+*.apk
+*.aab
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+ios/build/
+ios/DerivedData/
+.DS_Store
+Thumbs.db

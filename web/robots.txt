@@ -1,0 +1,9 @@
+# 乾隆大藏经 · 在线阅读  https://www.cnfww.cn
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /bookmarks.php
+Disallow: /notes.php
+Disallow: /_import/
+
+Sitemap: https://www.cnfww.cn/sitemap.xml

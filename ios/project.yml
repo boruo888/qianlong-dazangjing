@@ -1,0 +1,25 @@
+name: QldApp
+options:
+  bundleIdPrefix: cn.cnfww
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.0"
+targets:
+  QldApp:
+    type: application
+    platform: iOS
+    sources:
+      - path: QldApp
+        excludes:
+          - "Resources/**"
+    resources:
+      - path: QldApp/Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: cn.cnfww.qldapp
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_CFBundleDisplayName: 乾隆大藏经
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.9"
